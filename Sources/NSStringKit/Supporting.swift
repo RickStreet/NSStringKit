@@ -4,6 +4,7 @@
 //
 //  Created by Rick Street on 10/20/21.
 //  Re-compiled for Xcode 15.0
+//  Updated to latest Swift 12/03/2026
 //
 
 import Cocoa
